@@ -184,6 +184,17 @@ h1 span { color: var(--lime); }
   cursor: pointer;
 }
 #rally-button:hover { background: #eaff9e; }
+.music-toggle {
+  margin: 0 1rem .75rem;
+  min-height: 2.4rem;
+  padding: .2rem .65rem;
+  border: 1px solid #7080a8;
+  color: var(--paper);
+  background: transparent;
+  font: 600 .88rem var(--font);
+  cursor: pointer;
+}
+.music-toggle:hover { border-color: var(--lime); color: var(--lime); }
 #rally-status, .no-game { color: var(--muted); font-size: .91rem; }
 .no-game { padding: 0 1rem .75rem; }
 .event { background: var(--lime); color: #1b220e; padding-block: clamp(2.2rem, 5.5vw, 4.2rem); }
