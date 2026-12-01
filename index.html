@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1124">
+<title>Olympickle Club · 周三匹克球球局</title>
+<meta name="description" content="2026 年 12 月 2 日（星期三）晚上 9–11 点，欢迎来 Pickle Pro 和 Olympickle Club 一起打球。">
+<meta property="og:title" content="Olympickle Club · 周三一起上场">
+<meta property="og:description" content="12 月 2 日，星期三，晚上 9–11 点。Pickle Pro 见！">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://samson372006.github.io/olympickle-club/pickleball-night.webp">
+<link rel="stylesheet" href="style.css">
+<script src="rally.js" defer></script>
+</head>
+<body>
+<header class="masthead wrap">
+  <a class="wordmark" href="#top"><span class="brand-ball" aria-hidden="true">●</span> OLYMPICKLE <span>CLUB</span></a>
+  <a class="header-link" href="#event">球局详情</a>
+</header>
+<main id="top">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="when"><time datetime="2026-12-02">12 月 2 日</time> · 星期三晚</p>
+      <h1 id="hero-title">周三，<br><span>一起上场！</span></h1>
+      <p class="intro">来 Pickle Pro 跟 Olympickle Club 打几拍。第一次玩也欢迎，带着想打球的心情来就好。</p>
+      <a class="event-link" href="#event">查看球局详情</a>
+    </div>
+    <section class="rally" aria-labelledby="rally-title">
+      <div class="game-bar">
+        <h2 id="rally-title">先来一轮热身</h2>
+        <div class="scores">
+          <span>回球 <strong id="rally-count">0</strong></span>
+          <span>最佳 <strong id="rally-best">0</strong></span>
+        </div>
+      </div>
+      <div class="court" aria-hidden="true">
+        <div class="court-field"></div>
+        <div class="court-lines"></div>
+        <div class="court-net"></div>
+        <div class="target"></div>
+        <div class="paddle far" id="far-paddle"></div>
+        <div class="paddle near" id="near-paddle"></div>
+        <div class="rally-ball" id="rally-ball"></div>
+      </div>
+      <div class="game-controls">
+        <button id="rally-button" type="button" aria-describedby="rally-status">开球</button>
+        <p id="rally-status" role="status">等球进入亮起的区域，点「回球」或按空格。</p>
+      </div>
+      <noscript><p class="no-game">开启 JavaScript 就能在这里打几拍。</p></noscript>
+    </section>
+  </section>
+  <section class="event" id="event" aria-labelledby="event-title">
+    <div class="wrap">
+      <h2 id="event-title">球局详情</h2>
+      <dl class="event-facts">
+        <div><dt>日期</dt><dd><time datetime="2026-12-02">2026 年 12 月 2 日</time><small>星期三</small></dd></div>
+        <div><dt>时间</dt><dd>晚上 9–11 点<small>9:00–11:00 PM</small></dd></div>
+        <div><dt>地点</dt><dd>Pickle Pro</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="welcome wrap" aria-labelledby="welcome-title">
+    <figure><img src="pickleball-night.webp" width="1440" height="960" loading="lazy" alt="两位球友在蓝色室内球场上对打匹克球"></figure>
+    <div>
+      <h2 id="welcome-title">场上见！</h2>
+      <p>刚想试试匹克球，或已经打得很熟，都欢迎来。约上朋友也可以，一个人来同样欢迎。周三晚上，Pickle Pro 见。</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">Olympickle Club</footer>
+</body>
+</html>
