@@ -10,8 +10,8 @@
 <meta property="og:description" content="12 月 2 日，星期三，晚上 9–11 点。Pickle Pro 见！">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://samson372006.github.io/olympickle-club/pickleball-night.webp">
-<link rel="stylesheet" href="style.css">
-<script src="rally.js" defer></script>
+<link rel="stylesheet" href="style.css?v=audio2">
+<script src="rally.js?v=audio2" defer></script>
 </head>
 <body>
 <header class="masthead wrap">
@@ -47,8 +47,10 @@
         <button id="rally-button" type="button" aria-describedby="rally-status">开球</button>
         <p id="rally-status" role="status">等球进入亮起的区域，点「回球」或按空格。</p>
       </div>
-      <audio id="warmup-music" src="warmup.mp3" preload="auto" loop></audio>
-      <button class="music-toggle" id="music-toggle" type="button" aria-controls="warmup-music" hidden>播放音乐</button>
+      <div class="music-panel">
+        <p id="music-label">热身音乐</p>
+        <audio id="warmup-music" src="warmup-audio.mp3" preload="auto" controls loop aria-labelledby="music-label"></audio>
+      </div>
       <noscript><p class="no-game">开启 JavaScript 就能在这里打几拍。</p></noscript>
     </section>
   </section>

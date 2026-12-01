@@ -10,7 +10,6 @@
   const count = document.querySelector('#rally-count');
   const best = document.querySelector('#rally-best');
   const music = document.querySelector('#warmup-music');
-  const musicToggle = document.querySelector('#music-toggle');
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   const farEnd = 28;
@@ -30,18 +29,9 @@
     music.play().catch(() => {});
   }
 
-  music.volume = .32;
-  music.addEventListener('play', () => { musicToggle.textContent = '暂停音乐'; });
-  music.addEventListener('pause', () => { musicToggle.textContent = '播放音乐'; });
-  musicToggle.addEventListener('click', () => {
+  music.addEventListener('play', () => {
     startMusicOnServe = false;
-    if (music.paused) {
-      playMusic();
-    } else {
-      music.pause();
-    }
   });
-  musicToggle.hidden = false;
 
   function placeBall(x, y) {
     position = { x, y };
